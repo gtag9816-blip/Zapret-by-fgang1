@@ -1,0 +1,7 @@
+### Roblox
+robloxcom	      = "https://roblox.com"
+wwwrobloxcom	      = "https://www.roblox.com"
+authrobloxcom         = "https://auth.roblox.com"
+rbxcdncom             = "https://rbxcdn.com"
+gamejoinrobloxcom     = "https://gamejoin.roblox.com"
+clientrobloxcom       = "https://client.roblox.com"

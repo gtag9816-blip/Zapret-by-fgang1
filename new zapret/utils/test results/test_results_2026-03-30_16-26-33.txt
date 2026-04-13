@@ -1,0 +1,273 @@
+﻿
+Config: general (ALT).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT2).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT3).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT4).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 47 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 45 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 46 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 47 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT5).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT6).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT7).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT8).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT9).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT10).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT11).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 57 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT12)v2.bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 55 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT14).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (ALT15).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 44 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 43 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (DOUBLE FAKE ALT).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (DOUBLE FAKE ALT2).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 43 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 43 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (DOUBLE FAKE).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 56 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (EXPERIMENTAL TS).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO ALT).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO ALT2).bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO ALT3).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO ALT5).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO ALT6).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (FAKE TLS AUTO).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (HOSTFAKESPLIT TS).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (SIMPLE FAKE ALT).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (SIMPLE FAKE ALT2).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 45 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 45 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 45 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general (SIMPLE FAKE).bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  wwwrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 42 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: general.bat (Type: standard)
+  UNKNOWN : HTTP:ERROR | Ping: Timeout
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+Config: test.bat (Type: standard)
+  robloxcom : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 46 ms
+  wwwrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  authrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  rbxcdncom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+  gamejoinrobloxcom : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 41 ms
+  clientrobloxcom : HTTP:SSL   TLS1.2:SSL   TLS1.3:SSL   | Ping: Timeout
+
+=== ANALYTICS ===
+general (SIMPLE FAKE ALT2).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT4).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT6).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (ALT15).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT5).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general.bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (ALT).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT7).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (ALT14).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (DOUBLE FAKE).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (FAKE TLS AUTO ALT6).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (FAKE TLS AUTO ALT).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (ALT12)v2.bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT9).bat : HTTP OK: 7, ERR: 7, UNSUP: 4, Ping OK: 4, Fail: 2
+general (SIMPLE FAKE).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT10).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT3).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (FAKE TLS AUTO ALT2).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (FAKE TLS AUTO).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (DOUBLE FAKE ALT2).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (FAKE TLS AUTO ALT5).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (SIMPLE FAKE ALT).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT8).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+general (FAKE TLS AUTO ALT3).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (EXPERIMENTAL TS).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT2).bat : HTTP OK: 0, ERR: 13, UNSUP: 3, Ping OK: 3, Fail: 3
+test.bat : HTTP OK: 2, ERR: 12, UNSUP: 4, Ping OK: 4, Fail: 2
+general (HOSTFAKESPLIT TS).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (ALT11).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+general (DOUBLE FAKE ALT).bat : HTTP OK: 8, ERR: 6, UNSUP: 4, Ping OK: 4, Fail: 2
+Best strategy: general (SIMPLE FAKE ALT2).bat
